@@ -33,8 +33,8 @@ Kelompok 6 4KA22 - Mata Kuliah PPSI
 |------|--------------|
 | [Melvin Diandra] | 10123662 |
 | [Chandra Budianto] | 10123269 |
-| [Nita Lutfyah A.W] | 1123002 |
-| [Satria Ananda H.S] | 1123231 |
+| [Nita Lutfyah A.W] | 11123002 |
+| [Satria Ananda H.S] | 11123231 |
 | [Fatikah Puspa] | 10122481 |
 
 ## 📜 Lisensi
